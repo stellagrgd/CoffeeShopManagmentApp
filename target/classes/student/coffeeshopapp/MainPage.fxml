@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="student.coffeeshopapp.MainPageController"
+            stylesheets="@styles/MainCss.css"
+            prefWidth="1250" prefHeight="700">
+
+    <top>
+        <HBox spacing="20" alignment="CENTER_RIGHT" style="-fx-padding: 20;">
+            <Button fx:id="btnLogout"
+                    text="Logout"
+                    styleClass="logout-btn"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="25" alignment="CENTER"
+              style="-fx-background-color:#F3EDE2;">
+            
+            <Label text="Coffee Shop Management"
+                   style="-fx-font-size: 40px; -fx-text-fill: #5A4633; -fx-font-weight: bold;" />
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Products" fx:id="btnProducts" styleClass="main-btn"/>
+                <Button text="Orders" fx:id="btnOrders" styleClass="main-btn"/>
+                <Button text="Users" fx:id="btnUsers" styleClass="main-btn"/>
+                <Button text="My Orders" fx:id="btnMyOrders" styleClass="main-btn"/>
+                <Button text="Log File" fx:id="btnLogs" styleClass="main-btn"/>
+            </HBox>
+        </VBox>
+    </center>
+
+    <bottom>
+        <Label fx:id="lblLoggedUser"
+               style="-fx-font-size:18px; -fx-text-fill:#5A4633; -fx-font-weight:bold; -fx-padding: 0 0 20 20;"/>
+    </bottom>
+
+</BorderPane>

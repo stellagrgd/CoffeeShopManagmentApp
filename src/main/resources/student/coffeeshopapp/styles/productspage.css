@@ -1,0 +1,27 @@
+.root {
+    -fx-background-color: #fdf6ec;
+    -fx-font-family: "Segoe UI";
+}
+
+.page-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6b4f34;
+    -fx-padding: 15 0 20 0;
+}
+
+.table-view {
+    -fx-background-color: #fff8f0;
+    -fx-border-color: #d4b483;
+}
+
+.button {
+    -fx-background-color: #d4b483;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #b89966;
+}

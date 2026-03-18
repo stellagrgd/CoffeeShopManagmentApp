@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.coffeeshopapp.AddOrderPageController"
+      spacing="15" alignment="TOP_CENTER"
+      prefWidth="600" prefHeight="650"
+      style="-fx-background-color:#F6F2EA; -fx-padding:20;">
+
+    <Label text="Create New Order"
+           style="-fx-font-size:28px; -fx-font-weight:bold; -fx-text-fill:#5A4633;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="User:" style="-fx-font-size:18px;"/>
+        <ComboBox fx:id="cmbUsers" prefWidth="250"/>
+    </HBox>
+
+    <Label text="Select Products"
+           style="-fx-font-size:20px; -fx-font-weight:bold; -fx-text-fill:#333;"/>
+
+    <TableView fx:id="tblProducts" prefHeight="350" prefWidth="550">
+        <columns>
+            <TableColumn fx:id="colName" text="Product" prefWidth="200"/>
+            <TableColumn fx:id="colPrice" text="Price (€)" prefWidth="100"/>
+            <TableColumn fx:id="colQuantity" text="Qty" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Label text="Total:" style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+        <Label fx:id="lblTotal" text="0.00 €" style="-fx-font-size:22px; -fx-text-fill:#3D2E1E;"/>
+    </HBox>
+
+    <Button fx:id="btnConfirm" text="Confirm Order" 
+            style="-fx-background-color:#C8A16A; -fx-text-fill:white; -fx-font-size:18px;"/>
+
+</VBox>

@@ -1,0 +1,31 @@
+.details-root {
+    -fx-padding: 20;
+    -fx-background-color: #F8F5EE;
+}
+
+.details-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5A4633;
+}
+
+.details-table {
+    -fx-border-color: #D6C8B0;
+    -fx-background-color: white;
+}
+
+.total-label {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5A4633;
+}
+
+.total-value {
+    -fx-font-size: 20px;
+    -fx-text-fill: #3E2F22;
+}
+
+
+.export-btn:hover {
+    -fx-background-color: #A18457;
+}

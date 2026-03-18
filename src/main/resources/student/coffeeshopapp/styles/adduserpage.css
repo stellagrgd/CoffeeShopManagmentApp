@@ -1,0 +1,7 @@
+.combo-box .text-field {
+    -fx-prompt-text-fill: #888888;
+}
+
+.combo-box .list-cell:empty {
+    -fx-text-fill: #888888;
+}

@@ -1,0 +1,102 @@
+2025-11-21T14:19:00.337205500 - AddOrder page opened
+2025-11-21T14:19:00.501728600 - Loading users...
+2025-11-21T14:19:00.502728300 - Users loaded successfully
+2025-11-21T14:19:00.641575300 - Loading products...
+2025-11-21T14:19:00.642581 - Products loaded successfully
+2025-11-21T14:19:05.582539500 - AddOrder page opened
+2025-11-21T14:19:05.682014800 - Loading users...
+2025-11-21T14:19:05.682934300 - Users loaded successfully
+2025-11-21T14:19:05.778148200 - Loading products...
+2025-11-21T14:19:05.779148600 - Products loaded successfully
+2025-11-21T14:19:07.948088500 - Changed quantity: product=Sandwich qty=1
+2025-11-21T14:19:08.374809500 - Changed quantity: product=Espresso qty=1
+2025-11-21T14:19:08.827196900 - Changed quantity: product=Cappuccino qty=1
+2025-11-21T14:19:13.675425300 - Order confirmation started by user: maria
+2025-11-21T14:19:13.676424700 - Order item added: Sandwich x1
+2025-11-21T14:19:13.676424700 - Order item added: Espresso x1
+2025-11-21T14:19:13.677423300 - Order item added: Cappuccino x1
+2025-11-21T14:19:13.781782600 - Order created. OrderID=6 Total=10.5
+2025-11-21T14:19:13.819225100 - Order items inserted successfully for order 6
+2025-11-21T14:19:13.828449200 - Order completed successfully and window closed
+2025-11-24T14:17:40.724167200 - AddOrder page opened
+2025-11-24T14:17:40.926501300 - Loading users...
+2025-11-24T14:17:40.927504200 - Users loaded successfully
+2025-11-24T14:17:41.155419400 - Loading products...
+2025-11-24T14:17:41.156417800 - Products loaded successfully
+2025-11-24T14:50:40.914176 - AddOrder page opened
+2025-11-24T14:50:41.105943900 - Loading users...
+2025-11-24T14:50:41.106943100 - Users loaded successfully
+2025-11-24T14:50:41.345333300 - Loading products...
+2025-11-24T14:50:41.346332300 - Products loaded successfully
+2025-11-24T14:50:44.608363800 - Changed quantity: product=Sandwich qty=1
+2025-11-24T14:50:44.745143 - Changed quantity: product=Sandwich qty=2
+2025-11-24T14:50:44.746142700 - Changed quantity: product=Sandwich qty=2
+2025-11-24T14:50:44.877110800 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:50:44.879115100 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:50:44.880108500 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:50:45.144993700 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:50:45.144993700 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:50:45.145993200 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:50:45.146993400 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:50:46.594705600 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:50:46.596699 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:50:46.597698300 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:50:46.598697500 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:50:46.599697300 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:50:47.253887100 - Order confirmation started by user: maria
+2025-11-24T14:50:47.254887500 - Order item added: Sandwich x5
+2025-11-24T14:50:47.522224400 - Order confirmation error: ERROR: column "order_date" does not exist
+  Detail: There is a column named "order_date" in table "orders", but it cannot be referenced from this part of the query.
+  Position: 68
+2025-11-24T14:52:10.283384400 - AddOrder page opened
+2025-11-24T14:52:10.471610100 - Loading users...
+2025-11-24T14:52:10.472607400 - Users loaded successfully
+2025-11-24T14:52:10.691126900 - Loading products...
+2025-11-24T14:52:10.692127600 - Products loaded successfully
+2025-11-24T14:52:14.945941400 - Changed quantity: product=Sandwich qty=1
+2025-11-24T14:52:15.100403 - Changed quantity: product=Sandwich qty=2
+2025-11-24T14:52:15.101404500 - Changed quantity: product=Sandwich qty=2
+2025-11-24T14:52:15.313103 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:52:15.314101500 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:52:15.315101 - Changed quantity: product=Sandwich qty=3
+2025-11-24T14:52:15.414398200 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:52:15.415396300 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:52:15.416395500 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:52:15.416395500 - Changed quantity: product=Sandwich qty=4
+2025-11-24T14:52:15.834103700 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:52:15.836103300 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:52:15.837102200 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:52:15.838102500 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:52:15.839101500 - Changed quantity: product=Sandwich qty=5
+2025-11-24T14:52:16.705251 - Order confirmation started by user: maria
+2025-11-24T14:52:16.706257700 - Order item added: Sandwich x5
+2025-11-24T14:52:16.927159100 - Order created. OrderID=7 Total=22.5
+2025-11-24T14:52:16.951281500 - Order items inserted successfully for order 7
+2025-11-24T14:52:16.974177 - Order completed successfully and window closed
+2025-11-26T14:10:14.922236700 - User logged in: admin
+2025-11-27T13:30:21.597437600 - User logged in: admin
+2025-11-27T13:30:39.927504700 - New user created: test
+2025-11-27T13:33:25.226898700 - User logged in: admin
+2025-11-27T13:44:26.791225100 - User logged in: admin
+2025-11-27T14:13:35.279842100 - User logged in: admin
+2025-11-27T14:14:00.348030500 - AddOrder page opened
+2025-11-27T14:14:00.435521700 - Loading users...
+2025-11-27T14:14:00.436521400 - Users loaded successfully
+2025-11-27T14:14:00.527775600 - Loading products...
+2025-11-27T14:14:00.528793 - Products loaded successfully
+2025-11-27T14:14:04.509289700 - Changed quantity: product=Brownie qty=1
+2025-11-27T14:14:04.640474700 - Changed quantity: product=Brownie qty=2
+2025-11-27T14:14:04.640474700 - Changed quantity: product=Brownie qty=2
+2025-11-27T14:14:05.101526300 - Changed quantity: product=Sandwich qty=1
+2025-11-27T14:14:06.416909100 - Changed quantity: product=Cappuccino qty=1
+2025-11-27T14:14:07.709528200 - Order confirmation started by user: test
+2025-11-27T14:14:07.710527900 - Order item added: Brownie x2
+2025-11-27T14:14:07.710527900 - Order item added: Sandwich x1
+2025-11-27T14:14:07.711527600 - Order item added: Cappuccino x1
+2025-11-27T14:14:07.812261900 - Order created. OrderID=8 Total=15.6
+2025-11-27T14:14:07.841220600 - Order items inserted successfully for order 8
+2025-11-27T14:14:07.851155 - Order completed successfully and window closed
+2025-11-27T14:14:10.676005300 - Order deleted: #8
+2025-11-28T13:56:52.338997 - User logged in: admin
+2025-11-28T14:00:13.328207300 - User logged in: admin
+2025-11-28T14:02:37.487605600 - User logged in: admin

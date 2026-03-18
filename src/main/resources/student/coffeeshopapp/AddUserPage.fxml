@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" prefHeight="300" prefWidth="400" spacing="15" style="-fx-background-color:#F6F2EA; -fx-padding:20;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="student.coffeeshopapp.AddUserPageController">
+
+    <Label style="-fx-font-size:26px; -fx-font-weight:bold;" text="Add New User" />
+
+    <TextField fx:id="txtUsername" prefWidth="250" promptText="Username" />
+
+    <PasswordField fx:id="txtPassword" prefWidth="250" promptText="Password" />
+
+    <Button fx:id="btnCreate" style="-fx-background-color:#C8A16A; -fx-text-fill:white; -fx-font-size:18px;" text="Create User" />
+
+</VBox>

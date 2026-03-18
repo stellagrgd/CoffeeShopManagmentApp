@@ -1,0 +1,10 @@
+.table-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #5A4633;
+    -fx-border-width: 2;
+}
+
+.table-column {
+    -fx-font-size: 16px;
+    -fx-text-fill: #5A4633;
+}

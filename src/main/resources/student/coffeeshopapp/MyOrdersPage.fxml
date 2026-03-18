@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.coffeeshopapp.MyOrdersPageController"
+      style="-fx-padding:20; -fx-background-color:#F6F2EA;">
+
+    <Label text="My Orders" style="-fx-font-size:24px; -fx-font-weight:bold;"/>
+
+    <TableView fx:id="tblOrders" prefWidth="650" prefHeight="400">
+        <columns>
+            <TableColumn fx:id="colId" text="Order ID" prefWidth="100"/>
+            <TableColumn fx:id="colUsername" text="User" prefWidth="200"/>
+            <TableColumn fx:id="colDate" text="Date" prefWidth="180"/>
+            <TableColumn fx:id="colTotal" text="Total (€)" prefWidth="120"/>
+            <TableColumn fx:id="colActions" text="Actions" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>

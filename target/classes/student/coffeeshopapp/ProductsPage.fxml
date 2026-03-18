@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="student.coffeeshopapp.ProductsPageController"
+            stylesheets="@styles/productspage.css">
+
+    <top>
+        <Label text="Products Management" styleClass="page-title" BorderPane.alignment="CENTER"/>
+    </top>
+
+    <center>
+        <VBox spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+            <TableView fx:id="tblProducts" prefHeight="400" prefWidth="700">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="80"/>
+                    <TableColumn fx:id="colName" text="Name" prefWidth="200"/>
+                    <TableColumn fx:id="colPrice" text="Price (€)" prefWidth="150"/>
+                    <TableColumn fx:id="colCategory" text="Category" prefWidth="150"/>
+                </columns>
+            </TableView>
+
+            <HBox spacing="10" alignment="CENTER">
+                <TextField fx:id="txtName" promptText="Product name" prefWidth="150"/>
+                <TextField fx:id="txtPrice" promptText="Price" prefWidth="100"/>
+                <TextField fx:id="txtCategory" promptText="Category" prefWidth="100"/>
+
+                <Button fx:id="btnAdd" text="Add"/>
+                <Button fx:id="btnUpdate" text="Update"/>
+                <Button fx:id="btnDelete" text="Delete"/>
+                <Button fx:id="btnRefresh" text="Refresh"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.coffeeshopapp.LoginPageController"
+      alignment="CENTER" spacing="20"
+      style="-fx-padding:40; -fx-background-color:#F6F2EA;"
+      prefWidth="400" prefHeight="350">
+
+    <Label text="Login"
+           style="-fx-font-size:28px; -fx-font-weight:bold;"/>
+
+    <TextField fx:id="txtUsername" promptText="Username" prefWidth="250"/>
+    <PasswordField fx:id="txtPassword" promptText="Password" prefWidth="250"/>
+
+    <Button fx:id="btnLogin" text="Connect"
+            style="-fx-background-color:#C8A16A; -fx-text-fill:white; -fx-font-size:16px;"
+            prefWidth="200"/>
+
+    <Button fx:id="btnSignup" text="Don't have an account? Click here"
+            style="-fx-background-color:transparent; -fx-text-fill:#6A5845; -fx-font-size:14px;"/>
+
+</VBox>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="student.coffeeshopapp.LogViewerPageController"
+            stylesheets="@styles/logviewerpage.css">
+
+    <children>
+        <VBox alignment="TOP_CENTER" spacing="20"
+              prefWidth="1200" prefHeight="700"
+              style="-fx-background-color:#F3EDE2;">
+
+            <Label text="Log File Viewer"
+                   style="-fx-font-size: 36px; -fx-text-fill:#5A4633; -fx-font-weight:bold;" />
+
+            <TableView fx:id="tblLogs" prefWidth="1000" prefHeight="500">
+                <columns>
+                    <TableColumn fx:id="colId" text="ID" prefWidth="80" />
+                    <TableColumn fx:id="colTime" text="Time" prefWidth="200" />
+                    <TableColumn fx:id="colUser" text="User" prefWidth="150" />
+                    <TableColumn fx:id="colType" text="Type" prefWidth="150" />
+                    <TableColumn fx:id="colDesc" text="Description" prefWidth="400" />
+                </columns>
+            </TableView>
+
+            <Button text="Refresh Logs" fx:id="btnRefresh" styleClass="main-btn"/>
+        </VBox>
+    </children>
+</AnchorPane>

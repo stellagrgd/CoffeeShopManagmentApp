@@ -1,0 +1,16 @@
+2025-11-12T18:46:22.105794500 - Order load error: ERROR: column u.username does not exist
+  Position: 20
+2025-11-12T18:46:23.350242200 - User load error: ERROR: column "username" does not exist
+  Position: 17
+2025-11-12T18:47:15.632294400 - Order load error: ERROR: column u.username does not exist
+  Position: 20
+2025-11-12T18:49:45.473828100 - User load error: ERROR: column "username" does not exist
+  Position: 17
+2025-11-12T18:56:29.206074 - Order load error: ERROR: column u.username does not exist
+  Position: 20
+2025-11-12T18:56:31.876631800 - User load error: ERROR: column "username" does not exist
+  Position: 17
+2025-11-12T19:23:18.497080300 - Order load error: ERROR: column o.total_amount does not exist
+  Position: 46
+2025-11-12T19:34:32.558474100 - Order load error: ERROR: column o.total_amount does not exist
+  Position: 46

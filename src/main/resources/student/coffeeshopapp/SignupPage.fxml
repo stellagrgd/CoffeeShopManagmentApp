@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.coffeeshopapp.SignupPageController"
+      spacing="20" alignment="CENTER"
+      style="-fx-padding:40; -fx-background-color:#F6F2EA;"
+      prefWidth="400" prefHeight="400">
+
+    <Label text="Create Account"
+           style="-fx-font-size:28px; -fx-font-weight:bold;"/>
+
+    <TextField fx:id="txtUsername" promptText="Username" prefWidth="250"/>
+    <PasswordField fx:id="txtPassword" promptText="Password" prefWidth="250"/>
+
+    <Button fx:id="btnCreate" 
+            text="Create &amp; Connect"
+            style="-fx-background-color:#C8A16A; -fx-text-fill:white; -fx-font-size:16px;"
+            prefWidth="200"/>
+
+</VBox>

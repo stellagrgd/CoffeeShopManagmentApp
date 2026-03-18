@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="student.coffeeshopapp.OrderDetailsPageController"
+      spacing="20"
+      styleClass="details-root"
+      stylesheets="@styles/OrderDetailsPage.css">
+
+    <Label text="Order Details" styleClass="details-title"/>
+
+    <TableView fx:id="tblItems" prefHeight="400" styleClass="details-table">
+        <columns>
+            <TableColumn fx:id="colProduct" text="Product" prefWidth="220"/>
+            <TableColumn fx:id="colQty" text="Quantity" prefWidth="120"/>
+            <TableColumn fx:id="colPrice" text="Price (€)" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="20" alignment="CENTER_RIGHT">
+        <Label text="Total:" styleClass="total-label"/>
+        <Label fx:id="lblTotal" text="0.00 €" styleClass="total-value"/>
+
+    </HBox>
+
+</VBox>

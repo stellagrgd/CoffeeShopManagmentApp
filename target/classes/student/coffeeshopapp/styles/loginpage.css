@@ -1,0 +1,24 @@
+.root {
+    -fx-background-color: #F6F2EA;
+}
+
+.label {
+    -fx-text-fill: #5A4634;
+}
+
+.button {
+    -fx-background-radius: 8;
+    -fx-background-color: #C8A16A;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+}
+
+.button:hover {
+    -fx-opacity: 0.85;
+}
+
+.text-field, .password-field {
+    -fx-border-color: #A18C74;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
